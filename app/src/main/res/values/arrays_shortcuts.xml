@@ -1,0 +1,22 @@
+<resources>
+    <string-array name="shortcut_add_movie_synonyms">
+        <item>add movie</item>
+        <item>add a movie</item>
+        <item>radarr</item>
+    </string-array>
+    <string-array name="shortcut_add_tv_synonyms">
+        <item>add tv show</item>
+        <item>add a series</item>
+        <item>sonarr</item>
+    </string-array>
+    <string-array name="shortcut_downloads_synonyms">
+        <item>downloads</item>
+        <item>download queue</item>
+        <item>download status</item>
+    </string-array>
+    <string-array name="shortcut_calendar_synonyms">
+        <item>calendar</item>
+        <item>upcoming releases</item>
+        <item>coming soon</item>
+    </string-array>
+</resources>

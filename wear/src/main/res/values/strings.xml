@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Media Manager</string>
+    <string name="tile_label">Media Manager</string>
+    <string name="tile_description">Quick media add and service status</string>
+</resources>

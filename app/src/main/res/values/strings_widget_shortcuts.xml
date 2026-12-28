@@ -1,0 +1,15 @@
+<resources>
+    <!-- Upcoming Releases widget -->
+    <string name="widget_upcoming_name">Upcoming Releases</string>
+    <string name="widget_upcoming_description">See your upcoming movie and TV show releases.</string>
+
+    <!-- App shortcuts (parity with iOS App Shortcuts) -->
+    <string name="shortcut_add_movie_short">Add Movie</string>
+    <string name="shortcut_add_movie_long">Add a movie to Radarr</string>
+    <string name="shortcut_add_tv_short">Add TV Show</string>
+    <string name="shortcut_add_tv_long">Add a TV show to Sonarr</string>
+    <string name="shortcut_downloads_short">Downloads</string>
+    <string name="shortcut_downloads_long">Check download status</string>
+    <string name="shortcut_calendar_short">Calendar</string>
+    <string name="shortcut_calendar_long">Upcoming releases</string>
+</resources>

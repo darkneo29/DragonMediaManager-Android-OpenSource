@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+   Sample backup rules file; uncomment and customize as necessary.
+   See https://developer.android.com/guide/topics/data/autobackup
+   for details.
+   Note: This file is ignored for devices older than API 31
+   See https://developer.android.com/about/versions/12/backup-restore
+-->
+<full-backup-content>
+    <!-- API keys and service tokens are stored in this Preferences DataStore. They must not
+         leave the device through automatic cloud backup. Users can explicitly export settings
+         from the app when they understand that the file contains secrets. -->
+    <exclude domain="file" path="datastore/media_manager_settings.preferences_pb" />
+    <exclude domain="sharedpref" path="dragon_updates.xml" />
+</full-backup-content>

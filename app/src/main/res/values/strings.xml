@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name">Dragon Media Manager</string>
+    <string name="car_app_name">Dragon Media</string>
+
+    <!-- Tasker Plugin Input Labels -->
+    <string name="tasker_input_action">Action</string>
+    <string name="tasker_input_movie_id">Movie ID</string>
+    <string name="tasker_input_series_id">Series ID</string>
+    <string name="tasker_input_tmdb_id">TMDB ID</string>
+    <string name="tasker_input_tvdb_id">TVDB ID</string>
+    <string name="tasker_input_search_query">Search Query</string>
+    <string name="tasker_input_quality_profile">Quality Profile ID</string>
+    <string name="tasker_input_root_folder">Root Folder Path</string>
+    <string name="tasker_input_monitored">Monitored</string>
+    <string name="tasker_input_search_after_add">Search After Add</string>
+    <string name="tasker_input_title">Title</string>
+
+    <!-- Tasker Plugin Output Labels -->
+    <string name="tasker_output_success">Success</string>
+    <string name="tasker_output_success_desc">Whether the action completed successfully</string>
+    <string name="tasker_output_message">Message</string>
+    <string name="tasker_output_message_desc">Result message from the action</string>
+    <string name="tasker_output_error">Error</string>
+    <string name="tasker_output_error_desc">Error message if the action failed</string>
+    <string name="tasker_output_count">Count</string>
+    <string name="tasker_output_count_desc">Generic count result</string>
+    <string name="tasker_output_data">Data</string>
+    <string name="tasker_output_data_desc">JSON data from the action</string>
+    <string name="tasker_output_movie_title">Movie Title</string>
+    <string name="tasker_output_movie_title_desc">Title of the movie</string>
+    <string name="tasker_output_movie_year">Movie Year</string>
+    <string name="tasker_output_movie_year_desc">Release year of the movie</string>
+    <string name="tasker_output_movie_status">Movie Status</string>
+    <string name="tasker_output_movie_status_desc">Status of the movie (downloaded, monitored, etc.)</string>
+    <string name="tasker_output_series_title">Series Title</string>
+    <string name="tasker_output_series_title_desc">Title of the TV series</string>
+    <string name="tasker_output_series_year">Series Year</string>
+    <string name="tasker_output_series_year_desc">First air year of the series</string>
+    <string name="tasker_output_series_status">Series Status</string>
+    <string name="tasker_output_series_status_desc">Status of the series</string>
+    <string name="tasker_output_download_count">Download Count</string>
+    <string name="tasker_output_download_count_desc">Number of items in download queue</string>
+    <string name="tasker_output_download_speed">Download Speed</string>
+    <string name="tasker_output_download_speed_desc">Current download speed</string>
+    <string name="tasker_output_wanted_count">Wanted Count</string>
+    <string name="tasker_output_wanted_count_desc">Number of wanted/missing items</string>
+    <string name="tasker_output_search_results">Search Results</string>
+    <string name="tasker_output_search_results_desc">JSON array of search results</string>
+    <string name="tasker_output_connection_status">Connection Status</string>
+    <string name="tasker_output_connection_status_desc">Status of service connections</string>
+
+    <!-- Tasker Plugin UI -->
+    <string name="tasker_plugin_title">MediaManager Action</string>
+    <string name="tasker_select_action">Select an action</string>
+    <string name="tasker_configure_action">Configure Action</string>
+    <string name="tasker_action_description">This action will be executed when the Tasker task runs.</string>
+</resources>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_add_movie"
+        android:shortcutId="add_movie"
+        android:shortcutLongLabel="@string/shortcut_add_movie_long"
+        android:shortcutShortLabel="@string/shortcut_add_movie_short">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="mediamanager://add/movie"
+            android:targetClass="com.example.mediamanager.MainActivity"
+            android:targetPackage="com.example.mediamanager" />
+        <capability-binding android:key="actions.intent.OPEN_APP_FEATURE">
+            <parameter-binding
+                android:key="feature"
+                android:value="@array/shortcut_add_movie_synonyms" />
+        </capability-binding>
+    </shortcut>
+
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_add_tv"
+        android:shortcutId="add_tv_show"
+        android:shortcutLongLabel="@string/shortcut_add_tv_long"
+        android:shortcutShortLabel="@string/shortcut_add_tv_short">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="mediamanager://add/tv"
+            android:targetClass="com.example.mediamanager.MainActivity"
+            android:targetPackage="com.example.mediamanager" />
+        <capability-binding android:key="actions.intent.OPEN_APP_FEATURE">
+            <parameter-binding
+                android:key="feature"
+                android:value="@array/shortcut_add_tv_synonyms" />
+        </capability-binding>
+    </shortcut>
+
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_downloads"
+        android:shortcutId="downloads"
+        android:shortcutLongLabel="@string/shortcut_downloads_long"
+        android:shortcutShortLabel="@string/shortcut_downloads_short">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="mediamanager://downloads"
+            android:targetClass="com.example.mediamanager.MainActivity"
+            android:targetPackage="com.example.mediamanager" />
+        <capability-binding android:key="actions.intent.OPEN_APP_FEATURE">
+            <parameter-binding
+                android:key="feature"
+                android:value="@array/shortcut_downloads_synonyms" />
+        </capability-binding>
+    </shortcut>
+
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_calendar"
+        android:shortcutId="calendar"
+        android:shortcutLongLabel="@string/shortcut_calendar_long"
+        android:shortcutShortLabel="@string/shortcut_calendar_short">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="mediamanager://calendar"
+            android:targetClass="com.example.mediamanager.MainActivity"
+            android:targetPackage="com.example.mediamanager" />
+        <capability-binding android:key="actions.intent.OPEN_APP_FEATURE">
+            <parameter-binding
+                android:key="feature"
+                android:value="@array/shortcut_calendar_synonyms" />
+        </capability-binding>
+    </shortcut>
+
+    <!-- App Actions: "Hey Google, open <feature> in Dragon Media Manager" -->
+    <capability android:name="actions.intent.OPEN_APP_FEATURE">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetClass="com.example.mediamanager.MainActivity"
+            android:targetPackage="com.example.mediamanager">
+            <parameter
+                android:name="feature"
+                android:key="feature" />
+        </intent>
+    </capability>
+</shortcuts>
