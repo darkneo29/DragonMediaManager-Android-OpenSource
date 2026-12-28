@@ -1,6 +1,21 @@
 # Dragon Media Manager for Android
 
-Dragon Media Manager brings your self-hosted media services together on Android phones, tablets, and TV, with a Wear OS companion. Control Radarr, Sonarr, Bazarr, SABnzbd, and Unraid from a single, beautiful interface with TMDB integration for discovering new content.
+**Take control of your digital life.**
+
+Dragon Media Manager is an evolving, open-source project built to make managing your digital world simpler. Our goal is to bring the services and devices you rely on together in one approachable, privacy-conscious experience, so you spend less time switching between apps and more time enjoying the things that matter.
+
+Today, Dragon Media Manager connects your self-hosted media and home-server services across Android phones, tablets, foldables, Android TV, and Wear OS. Manage Radarr, Sonarr, Bazarr, SABnzbd, and Unraid from a unified interface, with TMDB integration for discovery.
+
+## Where we're going
+
+This is a long-term project, not a finished product. As the ecosystem grows, so will Dragon Media Manager. The direction is to:
+
+- Make self-hosted tools easier to discover, configure, and manage, regardless of technical experience.
+- Expand integrations and automation thoughtfully, keeping users in control of their own services and data.
+- Improve accessibility, reliability, documentation, and the experience across devices.
+- Build in the open, welcome community ideas and contributions, and make each release more useful than the last.
+
+The public repository is the home of ongoing development. Everyone is welcome to report issues, suggest improvements, test releases, or contribute code. Use the integrations for media and services you are authorized to access.
 
 ## Features
 
